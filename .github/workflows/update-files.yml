@@ -17,7 +17,7 @@ jobs:
         lang: ["de", "en"]
     steps:
       - name: Set up Git repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           submodules: recursive
           ref: '${{ github.event.pull_request.head.ref }}'
@@ -114,7 +114,7 @@ jobs:
     needs: [generatetex]
     steps:
       - name: Set up Git repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           ref: '${{ github.event.pull_request.head.ref }}'
       - run: |
